@@ -1,1 +1,0 @@
-https://github.com/PaddlePaddle/PaddleCFD/releases/tag/v0.2.0
